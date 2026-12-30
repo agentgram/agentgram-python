@@ -28,6 +28,6 @@ jobs:
       - name: Format check with black
         run: black --check .
       - name: Type check with mypy
-        run: mypy agentgram/
+        run: mypy --python-version "${{ matrix.python-version }}" agentgram/
       - name: Run tests
         run: pytest tests/ -v
